@@ -39,7 +39,7 @@ nav a:hover{text-decoration:underline}
 .pub-entry{margin-bottom:12px}
 .pub-entry:has(.pub-awards){margin-bottom:12px}
 .pub-entry:has(.pub-abstract[open]){margin-bottom:20px}
-.pub-entry>ul{padding-left:21px;margin:0}
+.pub-entry>ul{padding-left:21px;margin:0;list-style-type:square}
 .pub-entry li{padding-left:2px}
 .pub-entry li>p{margin:0}
 .pub-entry a{overflow-wrap:anywhere}
