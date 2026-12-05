@@ -52,7 +52,7 @@ nav a:hover{text-decoration:underline}
 .degree-info h3{margin-bottom:2px}
 .degree-info p,.years p{margin:0;color:var(--muted)}
 .years{white-space:nowrap}
-footer{border-top:1px solid var(--line);padding:20px 0 28px;font-size:14px;color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:10px 0 14px;font-size:14px;color:var(--muted)}
 .skip{position:absolute;left:-9999px}
 .skip:focus{left:20px;top:12px;background:#fff;padding:8px;z-index:2}
 #title-block-header{display:none}
