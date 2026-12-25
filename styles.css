@@ -69,3 +69,13 @@ footer{border-top:1px solid var(--line);padding:10px 0 14px;font-size:14px;color
 @media(min-width:621px) and (max-width:900px){.site-header{margin-left:34px}}
 /* Slightly rebalance the desktop profile and biography columns. */
 @media(min-width:901px){.page-layout{grid-template-columns:300px minmax(0,1fr);gap:32px}.identity{transform:translate(0px,4px)}}
+
+/* Keep the language switch near the header divider without pushing the bio down,
+   so the portrait aligns with the first line of the introduction. */
+@media(min-width:621px){
+  .page-layout{position:relative}
+  .bio-language-switch{position:absolute;top:10px;right:0;margin:0}
+}
+@media(max-width:620px){
+  .bio-language-switch{position:static;margin:0 0 16px}
+}
