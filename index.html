@@ -30,6 +30,16 @@
 .pub-abstract>summary:focus-visible{outline:3px solid #a9c9de;outline-offset:4px}
 .pub-abstract[open]>summary{margin-bottom:10px}
 .pub-abstract>p{margin:0;padding-left:14px;border-left:3px solid var(--line);font-size:16px;line-height:1.55}
+
+/* Compact language toggle for the biography. */
+.bio-language-switch{display:flex;justify-content:flex-end;gap:7px;margin:0 0 16px}
+.bio-language-button{appearance:none;border:1px solid var(--line);border-radius:18px;background:#fff;color:var(--muted);padding:4px 13px;font:inherit;font-size:14px;line-height:1.45;cursor:pointer}
+.bio-language-button:hover{border-color:#aebfd0;color:var(--ink)}
+.bio-language-button.is-active{border-color:#9fb3c5;color:var(--blue);font-weight:600;background:#f7f9fb}
+.bio-language-button:focus-visible{outline:3px solid #a9c9de;outline-offset:3px}
+.bio-copy-zh{font-family:-apple-system,BlinkMacSystemFont,"PingFang SC","Microsoft YaHei",Arial,sans-serif;line-height:1.8}
+.bio-copy[hidden]{display:none}
+
 </style>
 
 <script type="application/ld+json">
@@ -80,12 +90,26 @@
 </div>
 <div class="main-content">
 <div class="bio">
+<div class="bio-language-switch" role="group" aria-label="Biography language">
+<button type="button" class="bio-language-button is-active" data-bio-language="en" aria-pressed="true">English</button>
+<button type="button" class="bio-language-button" data-bio-language="zh" aria-pressed="false" lang="zh-Hans">中文</button>
+</div>
+<div class="bio-copy" data-bio-copy="en" lang="en">
 <p>Hello and welcome! I am Yi Sui (pronounced “yee sway”), a PhD student in Industrial Relations at the <a href="https://www.cirhr.utoronto.ca/" target="_blank" rel="noopener noreferrer">Centre for Industrial Relations and Human Resources</a>, University of Toronto.</p>
 <p>My research focuses on transnational labor governance and comparative industrial relations. I study how international labor rules and institutions interact with governments and firms in the global economy. I explore these issues through studies of port state control inspections under the ILO’s Maritime Labour Convention, transnational collective bargaining, and labor provisions in trade agreements. I also examine how global supply chains shape working conditions in shipping.</p>
 <p>My work has been published in <em>Industrial and Labor Relations Review</em>, <em>Journal of Industrial Relations</em>, and several edited volumes. My research was named a finalist for the 2026 AOM UofSC-Douglas Nigh Best Paper Award and received the 2026 Best Paper (First Prize) from the Industrial Relations Committee of the China Association for Labor Studies.</p>
 <p>My research has been supported by a <a href="https://www.ilo.org/rdw2025" target="_blank" rel="noopener noreferrer">Regulating for Decent Work Conference Fellowship</a> from the International Labour Organization and a <a href="https://www.crimt.net/en/octrois/" target="_blank" rel="noopener noreferrer">Fieldwork Research Grant</a> from the CRIMT Partnership Project.</p>
 <p>Before joining the University of Toronto, I earned a Master of Economics (2026) and a Bachelor of Management (2024) in Labor Relations from Renmin University of China’s <a href="http://slhr.ruc.edu.cn/En/" target="_blank" rel="noopener noreferrer">School of Labor and Human Resources</a>, with a minor in Public Administration. I was fortunate to receive the <a href="https://news.ruc.edu.cn/2082867189195669505.html" target="_blank" rel="noopener noreferrer">Wu Yuzhang Scholarship</a>, the university’s highest student honor. In 2026, I was the only National Scholarship recipient from Renmin University of China to be featured in <a href="https://paper.people.com.cn/rmrb/pc/content/202605/05/content_30154883.html" target="_blank" rel="noopener noreferrer"><em>People’s Daily</em></a>.</p>
 <p>Feel free to contact me at <a href="mailto:yisui.sui@mail.utoronto.ca">yisui.sui@mail.utoronto.ca</a>.</p>
+</div>
+<div class="bio-copy bio-copy-zh" data-bio-copy="zh" lang="zh-Hans" hidden>
+<p>您好！我是隋意，现为多伦多大学产业关系与人力资源中心（<a href="https://www.cirhr.utoronto.ca/" target="_blank" rel="noopener noreferrer">Centre for Industrial Relations and Human Resources</a>）2026级博士生。</p>
+<p>我的研究聚焦跨国劳动治理与比较劳动关系，关注国际劳工规则与制度如何在全球经济中与政府和企业互动。具体而言，我的研究涉及国际劳工组织《海事劳工公约》框架下的港口国监督检查、跨国集体谈判、贸易协定中的劳工条款，以及全球供应链对航运业劳动条件的影响。</p>
+<p>我的研究成果发表于<em>Industrial and Labor Relations Review</em>、<em>Journal of Industrial Relations</em>等学术期刊及多部编著论文集中。我的研究曾入围2026年美国管理学会（AOM）UofSC–Douglas Nigh最佳论文奖，并获得2026年中国劳动学会劳动关系专业委员会年会优秀论文一等奖。</p>
+<p>我曾获国际劳工组织“体面劳动之治”大会（Regulating for Decent Work Conference）<a href="https://www.ilo.org/rdw2025" target="_blank" rel="noopener noreferrer">研究奖学金</a>，以及全球化与劳动跨校研究中心（CRIMT）<a href="https://www.crimt.net/en/octrois/" target="_blank" rel="noopener noreferrer">田野调查研究资助</a>。</p>
+<p>我于中国人民大学<a href="http://slhr.ruc.edu.cn/En/" target="_blank" rel="noopener noreferrer">劳动人事学院</a>获得劳动关系专业经济学硕士学位（2026年）和管理学学士学位（2024年），并辅修公共管理专业。在校期间，我曾获人大最高学生荣誉<a href="https://news.ruc.edu.cn/2082867189195669505.html" target="_blank" rel="noopener noreferrer">吴玉章奖学金</a>。2026年，我有幸作为人大全校唯一国家奖学金获得者代表登上<a href="https://paper.people.com.cn/rmrb/pc/content/202605/05/content_30154883.html" target="_blank" rel="noopener noreferrer">《人民日报》</a>。</p>
+<p>欢迎邮件联系：<a href="mailto:yisui.sui@mail.utoronto.ca">yisui.sui@mail.utoronto.ca</a>。</p>
+</div>
 </div>
 <section id="working-papers" class="page-section publications">
 <h2>Working Papers</h2>
@@ -200,4 +224,21 @@
 
 
 <script src="site_libs/quarto-html/zenscroll-min.js"></script>
+
+<script>
+document.querySelectorAll("[data-bio-language]").forEach(function(button){
+  button.addEventListener("click",function(){
+    var language=button.getAttribute("data-bio-language");
+    document.querySelectorAll("[data-bio-language]").forEach(function(item){
+      var active=item===button;
+      item.classList.toggle("is-active",active);
+      item.setAttribute("aria-pressed",active ? "true" : "false");
+    });
+    document.querySelectorAll("[data-bio-copy]").forEach(function(copy){
+      copy.hidden=copy.getAttribute("data-bio-copy")!==language;
+    });
+  });
+});
+</script>
+
 </body></html>
