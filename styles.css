@@ -81,3 +81,16 @@ footer{border-top:1px solid var(--line);padding:10px 0 14px;font-size:14px;color
 @media(max-width:620px){
   .bio-language-switch{position:static;margin:0 0 16px}
 }
+
+/* Place the language toggle directly above the introduction, aligned to its left edge. */
+@media(min-width:621px){
+  .main-content{position:relative}
+  .bio-language-switch{
+    position:absolute;
+    top:0;
+    left:0;
+    right:auto;
+    justify-content:flex-start;
+    margin:0;
+  }
+}
