@@ -97,7 +97,7 @@ footer{border-top:1px solid var(--line);padding:10px 0 14px;font-size:14px;color
 
 /* Set exact desktop spacing: 12px above and below the language toggle. */
 @media(min-width:621px){
-  .bio-language-switch{top:16px}
-  .bio{padding-top:56px}
-  .identity{padding-top:56px}
+  .bio-language-switch{top:20px}
+  .bio{padding-top:60px}
+  .identity{padding-top:60px}
 }
